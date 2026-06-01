@@ -1,0 +1,11 @@
+# Use this template only for videos that failed automatic YouTube retrieval.
+# Paste the MEDIA_FILE line into the matching VIDEO block in your existing Part C input.
+# Obtain/open the source normally and provide a local audio/video copy you are entitled to use.
+
+VIDEO: https://www.youtube.com/watch?v=sQuM5e0QGLg
+TITLE: We Are All Different - and THAT'S AWESOME!
+MEDIA_FILE: C:\Users\YourName\Downloads\sQuM5e0QGLg.mp4
+Q: List three things you learn about Steven from the clip. What promise did Steven make to the boy’s mom and did he keep it? Explain.
+Q: The boy says that Steven makes him laugh. Give two examples of how he does this. The boy also says, “Steven is exactly who he was meant to be”. Explain what he means.
+Q: What makes Steven special? Give one example. The boy calls Steven “Uncle Steven”. Explain why.
+Q: The boy says that Steven makes him and other people smile. Give two examples of how he does this. At the end of the clip, the boy also says, “Steven doesn’t try to be like anyone else.” Explain what he means.

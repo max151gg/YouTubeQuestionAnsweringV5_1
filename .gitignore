@@ -1,0 +1,13 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+downloads/*
+!downloads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+manual_media/*
+!manual_media/.gitkeep
+manual_transcripts/*
+!manual_transcripts/.gitkeep

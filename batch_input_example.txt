@@ -1,0 +1,10 @@
+# VERSION 5 BATCH INPUT EXAMPLE
+# Replace these sample links with actual YouTube URLs.
+
+VIDEO: https://www.youtube.com/watch?v=VIDEO_ID_001
+Q: What makes this site extraordinary? Give one example.
+Q: What challenge is described in the video?
+
+VIDEO: https://youtu.be/VIDEO_ID_002
+Q: What is the main subject of the video?
+Q: Why is this subject important according to the speaker?
